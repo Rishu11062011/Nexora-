@@ -23,7 +23,8 @@
     "llama.rn": "0.13.0-rc.13"
   },
   "devDependencies": {
-    "@types/react": "~19.1.0",
-    "typescript": "~5.9.2"
+  "@types/react": "~19.1.0",
+  "typescript": "~5.9.2",
+  "babel-preset-expo": "~54.0.0"
   }
 }
