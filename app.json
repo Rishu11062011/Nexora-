@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Nexora AI",
+    "slug": "nexora-ai-local",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "nexoraai",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.nexora.ai",
+      "versionCode": 2
+    },
+    "plugins": [
+      "expo-router",
+      "expo-document-picker",
+      [
+        "llama.rn",
+        {
+          "forceCxx20": true
+        }
+      ]
+    ],
+    "extra": {
+      "description": "Private on-device AI assistant"
+    }
+  }
+}
