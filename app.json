@@ -14,12 +14,14 @@
     "plugins": [
       "expo-router",
       "expo-document-picker",
-      [
-        "llama.rn",
-        {
-          "forceCxx20": true
-        }
-      ]
+[
+  "llama.rn",
+  {
+    "forceCxx20": true,
+    "enableOpenCL": false
+  }
+]
+
     ],
     "extra": {
       "description": "Private on-device AI assistant"
